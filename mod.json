@@ -6,10 +6,10 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "yourname.auto-deco",
+	"id": "RobtopGames.auto-deco",
 	"name": "Auto Deco",
 	"version": "v1.0.0",
-	"developer": "YourName",
+	"developer": "RobtopGames",
 	"description": "One-click layout decoration with presets like Slaughterhouse and Acheron.",
 	"tags": ["editor", "utility", "customization"],
 	"settings": {
