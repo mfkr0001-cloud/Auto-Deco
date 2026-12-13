@@ -13,7 +13,7 @@ jobs:
       matrix:
         config:
           - name: Ios
-            os: ios-latest
+            os: macOS-latest
           - name: Windows
             os: windows-latest
           - name: macOS
